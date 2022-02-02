@@ -8,7 +8,7 @@ Intro
 
 My electrictal technician told me that the wiring in my house is too old and cannot deliver even full single phase power. He warned me to monitor my house's consumption and keep it under 30 Ampere. This is the main reason for this project.
 
-[Finished product](https://github.com/leungkimming/ehome/blob/master/doc/IMG_5466.jpg)
+![eHome](/doc/IMG_5466.jpg)
 
 This device provides the following functions:
 
